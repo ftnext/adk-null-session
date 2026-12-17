@@ -1,0 +1,10 @@
+{
+  "name": "echo_agent",
+  "description": "Stateless echo agent that reports the session event count.",
+  "url": "http://127.0.0.1:8000/a2a/echo_agent",
+  "version": "1.0.0",
+  "capabilities": {},
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["text/plain"],
+  "skills": []
+}
